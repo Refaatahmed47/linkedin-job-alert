@@ -1,1 +1,1 @@
-{"stats": {"cycles": 122, "sent": 26, "errors": 115, "since": "2026-12-20T05:23:54Z"}, "fail_streak": 5, "warned": false, "last_summary": "2026-12-20"}
+{"stats": {"cycles": 123, "sent": 26, "errors": 116, "since": "2026-12-20T05:23:54Z"}, "fail_streak": 6, "warned": true, "last_summary": "2026-12-20"}
